@@ -1,0 +1,462 @@
+/* ==================== Styling Umum ==================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8; 
+    color: #333;
+}
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+.page-title { color: #4CAF50; }
+.section-title { 
+    color: #4CAF50; 
+    border-bottom: 2px solid #FF9800; 
+    padding-bottom: 5px; 
+    margin-top: 40px;
+}
+
+/* ==================== Header & Keranjang ==================== */
+.header {
+    background-color: #4CAF50; 
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h1 { margin: 0; font-size: 1.8em; }
+
+.cart-icon {
+    position: relative;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+.cart-icon:hover {
+    transform: scale(1.1);
+}
+.cart-icon i {
+    font-size: 1.8em;
+}
+#cart-count {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: #FF9800;
+    color: white;
+    font-size: 0.75em;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    line-height: 1;
+}
+
+/* ==================== Navigasi Tab ==================== */
+.tabs {
+    display: flex;
+    background-color: #388E3C;
+    border-bottom: 3px solid #FF9800;
+}
+.tab-button {
+    padding: 15px 25px;
+    cursor: pointer;
+    background-color: #388E3C;
+    color: white;
+    border: none;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+.tab-button:hover { background-color: #4CAF50; }
+.tab-button.active {
+    background-color: white;
+    color: #4CAF50;
+    font-weight: bold;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.tab-content {
+    display: none;
+    padding: 20px 0;
+    border-top: none;
+    background-color: white;
+    min-height: 600px;
+}
+.tab-content.active { display: block; }
+
+/* ==================== Beranda Styling ==================== */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x400?text=Sawah+Pangaribuan') no-repeat center center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: fadeIn 1s ease-out;
+}
+.hero h2 { font-size: 2.5em; margin-bottom: 10px; }
+.hero p { font-size: 1.2em; margin-bottom: 25px; }
+
+.cta-button {
+    background-color: #FF9800;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.cta-button:hover { 
+    background-color: #F57C00; 
+    transform: translateY(-2px);
+}
+
+.keunggulan-grid {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 30px;
+}
+.keunggulan-item {
+    width: 30%;
+    padding: 20px;
+    background-color: #e8f5e9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: background-color 0.3s;
+}
+.keunggulan-item:hover {
+    background-color: #d1e7d2;
+}
+.keunggulan-item h4 { color: #388E3C; }
+
+/* ==================== Produk Styling ==================== */
+.filter-box {
+    margin-bottom: 20px; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px; 
+    background-color: #fff;
+    display: flex;
+    gap: 10px;
+}
+.filter-box input, .filter-box select {
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    flex-grow: 1;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding-top: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 { color: #388E3C; margin: 10px 0; font-size: 1.4em; }
+.price { font-size: 1.3em; font-weight: bold; color: #D32F2F; margin: 5px 0 15px 0; }
+.description { font-size: 0.9em; color: #666; margin-bottom: 15px; height: 40px; overflow: hidden; }
+
+.add-cart-button {
+    background-color: #FF9800; color: white; border: none; padding: 10px 20px;
+    border-radius: 50px; cursor: pointer; font-size: 1em; width: 100%;
+    transition: background-color 0.3s;
+}
+.add-cart-button:hover { background-color: #F57C00; }
+
+/* ==================== Akun Styling ==================== */
+.profile-container {
+    display: flex;
+    gap: 30px;
+}
+.profile-menu {
+    width: 250px;
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.profile-menu h3 { color: #4CAF50; margin-top: 0; }
+.profile-menu .profile-link {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+.profile-menu .profile-link:hover {
+    background-color: #e0e0e0;
+    color: #4CAF50;
+    padding-left: 15px;
+}
+/* Menandai link aktif di menu profil */
+.profile-menu .profile-link.active {
+    background-color: #e8f5e9;
+    color: #4CAF50;
+    font-weight: bold;
+    border-left: 4px solid #4CAF50;
+    padding-left: 15px;
+}
+
+.profile-content {
+    flex-grow: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+.order-item {
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+.order-item strong { color: #388E3C; }
+.logout-button {
+    background-color: #9E9E9E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+.logout-button:hover { background-color: #757575; }
+.warning-box {
+    margin-top: 20px; 
+    border: 1px dashed #FF9800; 
+    padding: 15px; 
+    background-color: #fff3e0;
+    border-radius: 5px;
+}
+.warning-box a { color: #FF9800; text-decoration: none; font-weight: bold; }
+
+/* ==================== Toast Notification ==================== */
+.toast {
+    visibility: hidden; 
+    min-width: 250px;
+    margin-left: -125px;
+    background-color: #388E3C;
+    color: #fff;
+    text-align: center;
+    border-radius: 50px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1001; 
+    left: 50%;
+    bottom: 30px;
+    font-size: 17px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.toast.show {
+    visibility: visible;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+/* Keyframes Animasi */
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;} 
+    to {bottom: 30px; opacity: 1;}
+}
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;} 
+    to {bottom: 0; opacity: 0;}
+}
+
+/* ==================== Keranjang & Checkout Modal Styling ==================== */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.7); 
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; 
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%; 
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+    animation: slideDown 0.5s;
+}
+
+@keyframes slideDown {
+    from {top: -300px; opacity: 0} 
+    to {top: 0; opacity: 1}
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close-button:hover,
+.close-button:focus {
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cart-items {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h4 {
+    margin: 0 0 5px 0;
+    color: #388E3C;
+}
+.cart-item-details p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #D32F2F;
+    font-weight: bold;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 15px;
+}
+.quantity-control button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+.quantity-control button:hover {
+    background-color: #388E3C;
+}
+.quantity-control span {
+    width: 20px;
+    text-align: center;
+}
+
+.remove-button {
+    background-color: transparent;
+    border: none;
+    color: #D32F2F;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.remove-button:hover {
+    color: #F44336;
+}
+
+.cart-summary {
+    text-align: right;
+    padding-top: 15px;
+    border-top: 2px solid #ddd;
+    margin-top: 10px;
+}
+.cart-summary h3 {
+    color: #4CAF50;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #FF9800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.checkout-button:hover {
+    background-color: #F57C00;
+}
+
+/* ==================== Responsif ==================== */
+@media (max-width: 768px) {
+    .header { flex-direction: row; align-items: center; }
+    .tabs { width: 100%; }
+    .tab-button { flex-grow: 1; text-align: center; padding: 10px 5px; font-size: 0.9em; }
+    .hero { padding: 40px 10px; }
+    .keunggulan-grid { flex-direction: column; gap: 15px; }
+    .keunggulan-item { width: 100%; }
+    .profile-container { flex-direction: column; }
+    .profile-menu { width: auto; }
+    .filter-box { flex-direction: column; }
+    .filter-box input, .filter-box select { width: 100%; margin-left: 0; }
+    .modal-content {
+        margin: 15% 10px; 
+        width: auto;
+    }
+}

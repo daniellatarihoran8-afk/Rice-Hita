@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rice Hita - Beras Premium Pangaribuan</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="header">
+        <h1>🌾 Rice Hita</h1>
+        <div class="cart-icon" onclick="openCartModal()">
+            <i class='bx bx-shopping-bag'></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-button active" onclick="openTab(event, 'beranda')">Beranda</button>
+        <button class="tab-button" onclick="openTab(event, 'produk')">Produk</button>
+        <button class="tab-button" onclick="openTab(event, 'akun')">Akun</button>
+    </div>
+
+    <main class="container">
+        <div id="beranda" class="tab-content active">
+            <div class="hero">
+                <h2>Beras Premium Pangaribuan untuk Kualitas Hidup Terbaik</h2>
+                <p>Pesan beras terbaik dengan mudah, cepat, dan terjamin stoknya, untuk masyarakat Tarutung.</p>
+                <a href="#" class="cta-button" onclick="openTab(event, 'produk')">Beli Beras Sekarang!</a>
+            </div>
+
+            <h3 class="section-title">Mengapa Memilih Rice Hita?</h3>
+            <div class="keunggulan-grid">
+                <div class="keunggulan-item">
+                    <h4>Stok Selalu Tersedia</h4>
+                    <p>Jaminan ketersediaan beras premium tanpa perlu khawatir kehabisan.</p>
+                </div>
+                <div class="keunggulan-item">
+                    <h4>Harga Stabil</h4>
+                    <p>Kami berkomitmen menjaga harga tetap terjangkau dan stabil.</p>
+                </div>
+                <div class="keunggulan-item">
+                    <h4>Order Cepat lewat HP</h4>
+                    <p>Proses pemesanan yang sederhana dan ringkas, cukup dari ponsel Anda.</p>
+                </div>
+            </div>
+
+            <h3 class="section-title">Produk Unggulan</h3>
+            <div id="unggulan-list-container" class="product-grid">
+            </div>
+        </div>
+
+        <div id="produk" class="tab-content">
+            <h2 class="page-title">Semua Produk Beras Rice Hita</h2>
+            <div class="filter-box">
+                <input type="text" id="search-input" placeholder="Cari Beras (Misal: Putih, Organik)...">
+                <select id="category-filter">
+                    <option value="all">Semua Kategori</option>
+                    <option value="putih">Beras Putih</option>
+                    <option value="merah">Beras Merah</option>
+                    <option value="organik">Beras Organik</option>
+                </select>
+            </div>
+            
+            <div id="product-list-container" class="product-grid">
+                </div>
+        </div>
+
+        <div id="akun" class="tab-content">
+            <h2 class="page-title">Profil Pengguna</h2>
+            <div class="profile-container">
+                <div class="profile-menu">
+                    <h3>Selamat Datang, Parmonangan!</h3>
+                    <p style="font-size: 0.9em; color: #666;">parmonangan.manurung@gmail.com</p>
+                    <hr>
+                    <a href="#" class="profile-link">Daftar Pesanan</a>
+                    <a href="#" class="profile-link">Edit Data Diri</a>
+                    <a href="#" class="profile-link">Ganti Password</a>
+                    <button class="logout-button">Logout</button>
+                </div>
+                
+                <div class="profile-content">
+                    </div>
+            </div>
+        </div>
+    </main>
+    
+    <div id="toast-notification" class="toast"></div>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeCartModal()">&times;</span> 
+            <h2><i class='bx bx-cart-alt'></i> Keranjang Belanja</h2>
+            
+            <div id="cart-items-container" class="cart-items">
+                </div>
+
+            <div class="cart-summary">
+                <p>Total Item: <span id="cart-total-items">0</span></p>
+                <h3>Total Harga: <span id="cart-total-price">Rp 0</span></h3>
+            </div>
+
+            <button class="checkout-button">
+                <i class='bx bxs-check-shield'></i> Lanjutkan ke Checkout
+            </button>
+        </div>
+    </div>
+    
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeCheckoutModal()">&times;</span> 
+            <h2><i class='bx bx-check-shield'></i> Proses Checkout</h2>
+            
+            <div id="checkout-form-container">
+                </div>
+            
+            <button id="confirm-order-button" class="checkout-button" style="background-color: #388E3C; margin-top: 15px;">
+                Konfirmasi Pesanan & Bayar
+            </button>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2025 Rice Hita. Dibuat oleh Daniella Tarihoran (240304050).</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
